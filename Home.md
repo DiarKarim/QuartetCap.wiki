@@ -4,7 +4,7 @@ This document describes how to use this software to simultaneously record motion
 
 The easiest way to use this software is via the latest executeable (1). Another, more complicated way of using this software is via the Unity editor (2). We will describe how to use the software using both methods:
 
-**1. Latest executeable option **
+** Latest executeable option **
 * Make sure the accompanying Qualisys project is loaded and running via QTM v2.16 in the background
 1. Locate the latest executable of this software
 2. Double click on the executable
@@ -12,7 +12,7 @@ The easiest way to use this software is via the latest executeable (1). Another,
 4. Type in the appropriate input fields the path to the chosen data storage directory, a trial name and the trial duration
 5. Hit the "Start Trial" button to get started. 
 
-**2. Unity editor option **
+** Unity editor option **
 * Make sure the accompanying Qualisys project is loaded and running via QTM v2.16 in the background
 1. Make sure Unity Edior version 2020.3.7f1 is installed
 2. In Unity Hub, if not already loaded, add the QuartetCap Unity project to the list of Projects and open it
